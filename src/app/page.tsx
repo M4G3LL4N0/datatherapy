@@ -1,14 +1,10 @@
 import { MarketingGraphicsStack } from "@/components/MarketingGraphicsStack";
 import { TrustStrip } from "@/components/TrustStrip";
-import Link from "next/link"
+import Link from "next/link";
 
 export default function Home() {
   return (
-        <div className="mx-auto max-w-6xl px-4 py-4 sm:px-6">
-          <TrustStrip />
-        </div>
-        <MarketingGraphicsStack />
-    <div className="min-h-screen bg-[#0a0a0a] text-white">
+    <main className="min-h-screen bg-[#0a0a0a] text-white">
       <section className="mx-auto flex min-h-[calc(100vh-8rem)] max-w-6xl flex-col justify-center px-6 pb-24 pt-32">
         <p className="text-xs uppercase tracking-[0.28em] text-white/45">Fear intelligence</p>
         <h1 className="mt-6 max-w-4xl text-5xl font-semibold tracking-tight sm:text-7xl">
@@ -39,6 +35,7 @@ export default function Home() {
             Fear library
           </Link>
         </div>
+        <TrustStrip className="mt-8 max-w-3xl" />
         <div className="mt-20 grid gap-6 md:grid-cols-3">
           {[
             {
@@ -65,6 +62,9 @@ export default function Home() {
           does not provide medical, legal, or financial advice—only education and structured interpretation.
         </p>
       </section>
-    </div>
-  )
+      <div className="mx-auto max-w-6xl px-4 py-4 sm:px-6">
+        <MarketingGraphicsStack />
+      </div>
+    </main>
+  );
 }
